@@ -75,7 +75,7 @@ nav:
   </a>
   <a class="button" href="http://10.13.7.15:3000" target="_blank" rel="noopener">
     <i class="icon fa-solid fa-key" aria-hidden="true"></i>
-    <span><span class="zh">申请 API Key（所内网络）</span><span class="en">Apply for an API Key (Intranet)</span></span>
+    <span><span class="zh">申请服务器（所内网络）</span><span class="en">Apply for a Server (Intranet)</span></span>
   </a>
 </div>
 
